@@ -1,0 +1,72 @@
+:root {
+  --bg: #ECEDEA;
+  --card-bg: #1C69C3;
+}
+
+body {
+  background: var(--bg);
+}
+
+.box {
+
+  background: var(--card-bg);
+}
+
+
+input::placeholder {
+  color: #FFFFFF;
+}
+
+.navbar {
+  background: var(--card-bg);
+}
+
+.navbar-item {
+  color: #FFFFFF;
+}
+
+.navbar-menu {
+  background: var(--card-bg);
+  /*box-shadow: 0 8px 8px rgba(0, 0, 0, 0.2);*/
+}
+
+.navbar-burger {
+  color: #FFFFFF;
+}
+
+.navbar-item:hover,
+.navbar-item.is-active {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #fff !important;
+}
+
+/* Card start*/
+.card {
+  overflow: hidden;
+  background: #FFFFFF;
+  /*color: var(--bg);*/
+}
+
+.title.no-padding {
+  margin-bottom: 0 !important;
+}
+
+.footer {
+  background: var(--card-bg);
+  color: #FFFFFF;
+}
+
+.footer p,
+/*strong {*/
+.footer strong {
+  color: #FFFFFF;
+}
+
+.footer a:hover {
+  color: #E3963C;
+}
+
+.fa {
+  color: #FFFFFF;
+  margin: 10px
+}

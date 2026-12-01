@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Nonfiction | Bryce Allen</title>
+      <!-- Bulma Version 1.0.4 -->
+    <link rel="stylesheet" href="https://unpkg.com/bulma@1.0.4/css/bulma.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@fortawesome/fontawesome-free/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.14"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="{% static 'resourcelibrary/images/Baldwin_WOMM_FILLED_WHITE.png' %}">
+    <style> ::-webkit-scrollbar{height:10px;width:10px}::-webkit-scrollbar-track{background:#efefef;border-radius:6px}::-webkit-scrollbar-thumb{background:#d5d5d5;border-radius:6px}::-webkit-scrollbar-thumb:hover{background:#c4c4c4}</style>
+  </head>
+
+  <body>
+
+    <!-- START NAV -->
+    <nav class="navbar is-spaced" aria-label="main navigation">
+      <div class="container">
+        <div class="navbar-brand">
+          <a class="navbar-item" href="/">
+			Bryce Allen
+          </a>
+          <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+        <div id="navbarMenu" class="navbar-menu">
+          <div class="navbar-start">
+            <a class="navbar-item" href="about.html" target="_blank">
+              About
+            </a>
+            <a class="navbar-item" href="nonfiction.html" target="_blank">
+              Nonfiction
+            </a>
+			<a class="navbar-item" href="creative-works.html" target="_blank">
+              Nonfiction
+            </a>
+            <a class="navbar-item" href="contact.html" target="_blank">
+              Contact
+            </a>
+            </div>
+        </div>
+      </div>
+    </nav>
+    <!-- END NAV -->
+	
+	<!-- START MAIN -->
+    <div class="container">
+		
+		## What's On My Mind
+
+		Founded by Bryce Allen, *What's On My Mind* is an independent literary platform dedicated to reading, storytelling, and intellectual curiosity.
+
+		Through essays, book reviews, podcasts, and educational resources, the project encourages readers to develop more deliberate relationships with literature and their own learning.
+
+		Its work centers on four interconnected ideas: becoming a better reader, building an independent curriculum, developing meaningful journaling practices, and understanding why stories work.
+
+		Whether examining a classic novel, exploring the structure of a film, or helping readers build sustainable reading habits, *What's On My Mind* approaches literature as both an art form and a lifelong practice.
+
+		**Visit What's On My Mind**
+    </div>
+	<!-- END MAIN -->
+    
+	<footer class="footer">
+      <div class="container">
+        <div class="columns">
+          
+          <div class="column has-text-centered">
+
+            <p>&copy; 2026 <a href="mailto:bryce@whatsonmymind.net">Bryce Allen</a>.</p>
+			
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+		document.addEventListener('DOMContentLoaded', () => {
+			const burger = document.querySelector('.navbar-burger');
+
+			if (!burger) return;
+
+			const menu = document.getElementById(burger.dataset.target);
+
+			if (!menu) return;
+
+			burger.addEventListener('click', () => {
+				const isActive = burger.classList.toggle('is-active');
+
+				menu.classList.toggle('is-active', isActive);
+
+				burger.setAttribute('aria-expanded', String(isActive));
+			});
+		});
+    </script>
+  </body>
+
+</html>
