@@ -1,194 +1,56 @@
-/* Resource Link Buttons */
-/*.buttons > .button,*/
-.primary-button {
-    background-color: #1C69C3;
-    padding: 0.5em 2em;
-}
-
-/* Resource Card Subtitles */
-.card-content > .media > .media-content > .subtitle > strong {
-    color: #E3963C;
-}
-
-/* Subscribe Button - Navigation */
-.navbar-end > .navbar-item > .buttons > .button {
-    background-color: #E3963C;
-    border-color: #E3963C;
-}
-
-.nav-subscribe-wrapper {
-    display: flex;
-    align-items: center;
-    padding: 0.5rem 0.75rem;
-    /*background: transparent;*/
-}
-
-.nav-subscribe-wrapper:hover,
-.nav-subscribe-wrapper:focus-within {
-    background: transparent;
-}
-
-/* Keep the area surrounding the button transparent */
-.navbar .nav-subscribe-wrapper,
-.navbar .nav-subscribe-wrapper:hover,
-.navbar .nav-subscribe-wrapper:focus-within {
-    background-color: transparent;
-}
-
-/* Preserve the Subscribe button's color */
-.navbar .nav-subscribe-wrapper .button,
-.footer > .container > .columns > .column > .buttons > .button,
-.secondary-button {
-    background-color: #E3963C;
-    color: #ffffff;
-    padding: 0.5em 2em;
-    /*padding: 0.5rem 0.75rem;*/
-}
-
-/* Preserve the button's color on hover */
-.navbar .nav-subscribe-wrapper .button:hover,
-.footer > .container > .columns > .column > .buttons > .button:hover {
-    background-color: #E3963C;
-    color: #ffffff;
-}
-
-
-/* Subscribe Button - Footer */
-/*
-.footer > .container > .columns > .column > .buttons > .button {
-    background-color: #E3963C;
-    border-color: #FFFFFF;
-    color: #FFFFFF;
-}
-*/
-
-/* Titles and Headings: Playfair Display Bold */
-
-.title {
-  font-family: "Playfair Display", serif;
-  font-optical-sizing: auto;
-  font-weight: 700;
-  font-style: normal;
-}
-
-/* Text: Lora */
-body {
-    font-family: "Lora", serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-}
-
-a {
-    color: #FFFFFF;
-}
-
-.primary-link {
-    color: #1C69C3;
-}
-
-.primary-link:hover {
-    color: #E3963C;
-}
-
-/* Navigation */
-.navbar-item img.womm-navbar-logo {
-    max-height: 4rem;
-    width: auto;
-    height: auto;
-}
-
-.navbar {
-    --bulma-navbar-item-img-max-height: 4rem;
-}
-
-svg {
-    width: 100%;
-    height: auto;
-    max-width: 100px;
-}
-
-.confirmation-description {
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-    line-height: 1.6;
-}
-
-/* WOMM Resource Library — Consistent Light Theme */
-
 :root {
-    color-scheme: light;
-    --womm-primary: #1C69C3;
-    --womm-secondary: #E3963C;
-    --womm-background: #ECEDEA;
-    --womm-text: #242424;
+  color-scheme: light;
+  --brand-blue: #1C69C3;
+  --brand-orange: #E3963C;
+  --page-background: #ECEDEA;
+  --body-text: #242424;
+  --surface: #FFFFFF;
 }
-
-html,
-body {
-    background-color: var(--womm-background);
-    color: var(--womm-text);
+html, body { min-height: 100%; background: var(--page-background); color: var(--body-text); }
+body { font-family: "Lora", Georgia, serif; font-weight: 400; line-height: 1.75; }
+h1, h2, h3, h4, .title, .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; }
+.navbar { background: var(--brand-blue); }
+.navbar-menu { background: var(--brand-blue); }
+.navbar-item { color: #FFFFFF; }
+.navbar-item:hover, .navbar-item:focus, .navbar-item.is-active {
+  background: rgba(255,255,255,.12) !important; color: #FFFFFF !important;
 }
-
-/* Keep form controls consistent across device themes */
-input,
-textarea,
-select {
-    color-scheme: light;
+.navbar-brand .brand-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  letter-spacing: -.02em;
 }
-
-/* Ensure readable text inside cards */
-.card {
-    background-color: #FFFFFF;
-    color: var(--womm-text);
-}
-
-.card .title,
-.card .content {
-    color: var(--womm-text);
-}
-
-/* Substack Sign Up Form on Home Page */
-.substack-embed-container {
-    width: 100%;
-    max-width: 480px;
-    margin-inline: auto;
-}
-
-.substack-embed-container iframe {
-    display: block;
-    width: 100%;
-    height: 180px;
-    border: 0;
-}
-
-.reading-companion-button {
-    max-width: 100%;
-    white-space: normal;
-    text-align: center;
-    height: auto;
-    min-height: 2.5em;
-    padding: 0.75em 1em;
-    line-height: 1.4;
-}
-
-@media (max-width: 480px) {
-    .substack-embed-container iframe {
-        height: 220px;
-    }
-    .footer > .container > .columns > .column,
-    .navbar > .container > #navbarMenu {
-        text-align: center;
-    }
-
-    .nav-subscribe-wrapper {
-        display: flex;
-        justify-content: center;
-    }
-
-    .reading-companion-button {
-        font-size: 0.875rem;
-        padding: 0.65em 0.85em;
-    }
+.navbar-burger { color: #FFFFFF; }
+.navbar-burger:hover { background: rgba(255,255,255,.12); }
+.title { color: var(--body-text); }
+.subtitle { color: #555555; }
+a { color: var(--brand-blue); }
+a:hover { color: var(--brand-orange); }
+.text-link { color: var(--brand-blue); text-decoration: underline; text-underline-offset: .18em; }
+.button { border-radius: 4px; font-family: "Lora", Georgia, serif; }
+.button.is-primary { background: var(--brand-blue); border-color: var(--brand-blue); color: #FFFFFF; }
+.button.is-primary:hover { background: #15569f; border-color: #15569f; color: #FFFFFF; }
+.button.is-secondary { background: var(--brand-orange); border-color: var(--brand-orange); color: #FFFFFF; }
+.button.is-secondary:hover { background: #c77c2a; border-color: #c77c2a; color: #FFFFFF; }
+.hero-body { padding: 4rem 1.5rem 3rem; }
+.intro-copy { font-size: 1.2rem; max-width: 42rem; }
+.portrait-frame { max-width: 440px; margin-inline: auto; overflow: hidden; border-radius: 4px; }
+.author-portrait { display: block; width: 100%; height: auto; object-fit: cover; }
+.home-intro { max-width: 880px; margin-inline: auto; }
+.page-header { max-width: 900px; margin-inline: auto; }
+.portfolio-section { max-width: 900px; margin-inline: auto; }
+.creative-writing { padding-top: 3rem; }
+.work-list { margin-top: 1.5rem; }
+.work-entry { padding: 0 0 1.35rem; margin: 0 0 1.5rem; border-bottom: 1px solid rgba(36,36,36,.16); }
+.work-entry:last-child { border-bottom: 0; }
+.work-entry .title { margin-bottom: .35rem; }
+.work-entry .subtitle { margin-bottom: .75rem; }
+.footer { background: var(--brand-blue); color: #FFFFFF; padding: 2rem 1.5rem; }
+.footer p, .footer a { color: #FFFFFF; }
+.footer a:hover { color: var(--brand-orange); }
+@media (max-width: 768px) {
+  .hero-body { padding: 2.5rem 1.25rem; }
+  .hero .title.is-1, .page-header .title.is-1 { font-size: 2.4rem; }
+  .navbar-menu { box-shadow: 0 8px 12px rgba(0,0,0,.12); }
 }
