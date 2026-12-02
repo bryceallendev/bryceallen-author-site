@@ -1,115 +1,65 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
-
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light">
-    <title>Bryce Allen</title>
-      <!-- Bulma Version 1.0.4 -->
-    <link rel="stylesheet" href="https://unpkg.com/bulma@1.0.4/css/bulma.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/@fortawesome/fontawesome-free/css/all.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.14"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/cards.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="icon" type="image/x-icon" href="{% static 'resourcelibrary/images/Baldwin_WOMM_FILLED_WHITE.png' %}">
-    <style> ::-webkit-scrollbar{height:10px;width:10px}::-webkit-scrollbar-track{background:#efefef;border-radius:6px}::-webkit-scrollbar-thumb{background:#d5d5d5;border-radius:6px}::-webkit-scrollbar-thumb:hover{background:#c4c4c4}</style>
-  </head>
-
-  <body>
-
-    <!-- START NAV -->
-    <nav class="navbar is-spaced" aria-label="main navigation">
-      <div class="container">
-        <div class="navbar-brand">
-          <a class="navbar-item" href="/">
-			Bryce Allen
-          </a>
-          <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-          </a>
-        </div>
-        <div id="navbarMenu" class="navbar-menu">
-          <div class="navbar-start">
-            <a class="navbar-item" href="about.html" target="_blank">
-              About
-            </a>
-            <a class="navbar-item" href="nonfiction.html" target="_blank">
-              Nonfiction
-            </a>
-			<a class="navbar-item" href="creative-works.html" target="_blank">
-              Nonfiction
-            </a>
-            <a class="navbar-item" href="contact.html" target="_blank">
-              Contact
-            </a>
-            </div>
-        </div>
-      </div>
-    </nav>
-    <!-- END NAV -->
-	
-	<!-- START MAIN -->
-    <div class="container">
-		# Bryce Allen
-
-*Writer · Essayist · Storyteller*
-
-Bryce Allen is a Pennsylvania-based writer, essayist, and creator whose work explores literature, storytelling, philosophy, and the relationship between the stories we consume and the lives we lead.
-
-As the founder of **What's On My Mind**, Bryce writes about books, reading, and the craft of storytelling, approaching literature with the conviction that great works deserve thoughtful engagement rather than passive consumption. His nonfiction ranges from practical essays on reading and journaling to literary criticism, book reviews, and explorations of narrative across film and television. He also hosts the *What's On My Mind Podcast*, extending those conversations into discussions of cinema, adaptations, and the creative decisions that make stories work.
-
-Beyond nonfiction, Bryce writes across multiple creative disciplines, with a particular interest in mystery and crime fiction, screenwriting, and theatre. His creative work is predominantly character-driven, exploring familial relationships, questions of heritage and legacy, and the often-rugged search for identity in the aftermath of profound loss. Across genres and mediums, his stories examine the weight of inherited histories, the consequences of personal choices, and the struggle to reconcile one's past with an uncertain future.
-
-His literary projects include a completed epic fantasy manuscript envisioned as the beginning of a larger series, alongside plans for a growing body of mystery and crime fiction. For stage and screen, Bryce's work leans toward dramatic storytelling, emphasizing complex characters, personal conflict, and the emotional consequences of loss and belonging.
-
-His first completed screenplay, *Wolves Den*, is currently the subject of a copyright registration application with the United States Copyright Office. Bryce is preparing to pursue literary representation, publication, and potential film development opportunities while continuing to expand his portfolio of original screenplays and other creative works.
-
-An avid reader who finishes approximately one hundred books annually, Bryce draws inspiration from a wide range of literary traditions, from classical philosophy and historical literature to contemporary fiction and speculative storytelling. His approach to reading emphasizes intellectual curiosity, deliberate study, and the belief that even the most intimidating works of literature can become accessible through patience and thoughtful engagement.
-
-Outside of writing, Bryce works professionally as a programmer and data analyst, bringing a complementary analytical perspective to his creative pursuits. Whether examining the structure of a novel, the construction of a screenplay, or the ideas underlying a philosophical text, he is interested not only in what stories communicate, but in **how and why they work**.
-
-Through his fiction, essays, and ongoing work with *What's On My Mind*, Bryce seeks to encourage a more deliberate relationship with literature, creativity, and the written word.
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Learn more about Bryce Allen, a Pennsylvania-based writer, essayist, and founder of What's On My Mind.">
+  <title>About | Bryce Allen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/bulma@1.0.4/css/bulma.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="assets/images/Baldwin_WOMM_FILLED_WHITE.png">
+</head>
+<body>
+<nav class="navbar is-spaced" aria-label="Main navigation">
+  <div class="container">
+    <div class="navbar-brand">
+      <a class="navbar-item brand-name" href="index.html">Bryce Allen</a>
+      <a role="button" class="navbar-burger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarMenu" data-target="navbarMenu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </a>
     </div>
-	<!-- END MAIN -->
-    
-	<footer class="footer">
-      <div class="container">
-        <div class="columns">
-          
-          <div class="column has-text-centered">
-
-            <p>&copy; 2026 <a href="mailto:bryce@whatsonmymind.net">Bryce Allen</a>.</p>
-			
-          </div>
-        </div>
+    <div id="navbarMenu" class="navbar-menu">
+      <div class="navbar-start">
+        <a class="navbar-item" href="writing.html">Writing</a>
+        <a class="navbar-item" href="about.html">About</a>
+        <a class="navbar-item" href="womm.html">What's On My Mind</a>
+        <a class="navbar-item" href="contact.html">Contact</a>
       </div>
-    </footer>
-    <script>
-		document.addEventListener('DOMContentLoaded', () => {
-			const burger = document.querySelector('.navbar-burger');
-
-			if (!burger) return;
-
-			const menu = document.getElementById(burger.dataset.target);
-
-			if (!menu) return;
-
-			burger.addEventListener('click', () => {
-				const isActive = burger.classList.toggle('is-active');
-
-				menu.classList.toggle('is-active', isActive);
-
-				burger.setAttribute('aria-expanded', String(isActive));
-			});
-		});
-    </script>
-  </body>
-
+    </div>
+  </div>
+</nav>
+<main class="container">
+  <section class="section content page-header">
+    <h1 class="title is-1">About Bryce Allen</h1>
+    <p class="subtitle is-4">Writer · Essayist · Storyteller</p>
+    <p>Bryce Allen is a Pennsylvania-based writer, essayist, and creator whose work explores literature, storytelling, philosophy, and the relationship between the stories we consume and the lives we lead.</p>
+    <p>As the founder of <em>What's On My Mind</em>, Bryce writes about books, reading, and the craft of storytelling, approaching literature with the conviction that great works deserve thoughtful engagement rather than passive consumption. His nonfiction ranges from practical essays on reading and journaling to literary criticism, book reviews, and explorations of narrative across film and television.</p>
+    <p>Beyond nonfiction, Bryce writes across multiple creative disciplines. His creative work is predominantly character-driven, exploring familial relationships, questions of heritage and legacy, and the often-rugged search for identity in the aftermath of profound loss. Across genres and mediums, his stories examine the weight of inherited histories, the consequences of personal choices, and the struggle to reconcile one's past with an uncertain future.</p>
+    <p>His creative portfolio includes a completed epic fantasy manuscript envisioned as the beginning of a larger series, as well as a completed feature-length screenplay, <em>Wolves Den</em>, which is currently the subject of a copyright registration application with the United States Copyright Office. He is continuing to develop additional screenwriting and creative projects.</p>
+    <p>An avid reader, Bryce draws inspiration from a wide range of literary traditions, from classical philosophy and historical literature to contemporary fiction and speculative storytelling. His approach to reading emphasizes intellectual curiosity, deliberate study, and the belief that even the most intimidating works of literature can become accessible through patience and thoughtful engagement.</p>
+    <p>Outside of writing, Bryce works professionally as a programmer and data analyst, bringing a complementary analytical perspective to his creative pursuits. Whether examining the structure of a novel, the construction of a screenplay, or the ideas underlying a philosophical text, he is interested not only in what stories communicate, but in how and why they work.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container has-text-centered">
+    <p>&copy; 2026 <a href="mailto:bryce@whatsonmymind.net">Bryce Allen</a>.</p>
+  </div>
+</footer>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const burger = document.querySelector('.navbar-burger');
+    const menu = document.getElementById('navbarMenu');
+    if (!burger || !menu) return;
+    burger.addEventListener('click', () => {
+      const expanded = burger.classList.toggle('is-active');
+      menu.classList.toggle('is-active', expanded);
+      burger.setAttribute('aria-expanded', String(expanded));
+    });
+  });
+</script>
+</body>
 </html>
