@@ -48,6 +48,7 @@ a:hover { color: var(--brand-orange); }
 .author-portrait { display: block; width: 100%; height: auto; object-fit: cover; }
 .home-intro { max-width: 880px; margin-inline: auto; }
 .page-header { max-width: 900px; margin-inline: auto; }
+.womm-wordmark { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto 1.5rem; }
 .portfolio-section { max-width: 900px; margin-inline: auto; }
 .creative-writing { padding-top: 3rem; }
 .work-list { margin-top: 1.5rem; }
