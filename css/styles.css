@@ -7,7 +7,16 @@
   --surface: #FFFFFF;
 }
 html, body { min-height: 100%; background: var(--page-background); color: var(--body-text); }
-body { font-family: "Lora", Georgia, serif; font-weight: 400; line-height: 1.75; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Lora", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.75;
+}
+main { flex: 1 0 auto; }
+.navbar, .footer { flex-shrink: 0; }
 h1, h2, h3, h4, .title, .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; }
 .navbar { background: var(--brand-blue); }
 .navbar-menu { background: var(--brand-blue); }
@@ -46,7 +55,7 @@ a:hover { color: var(--brand-orange); }
 .work-entry:last-child { border-bottom: 0; }
 .work-entry .title { margin-bottom: .35rem; }
 .work-entry .subtitle { margin-bottom: .75rem; }
-.footer { background: var(--brand-blue); color: #FFFFFF; padding: 2rem 1.5rem; }
+.footer { margin-top: auto; background: var(--brand-blue); color: #FFFFFF; padding: 2rem 1.5rem; }
 .footer p, .footer a { color: #FFFFFF; }
 .footer a:hover { color: var(--brand-orange); }
 @media (max-width: 768px) {
