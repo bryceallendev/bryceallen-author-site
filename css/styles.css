@@ -1,66 +1,234 @@
+/*
+ * Defines the site's visual presentation, layout, and responsive styling.
+ */
 :root {
-  color-scheme: light;
-  --brand-blue: #1C69C3;
-  --brand-orange: #E3963C;
-  --page-background: #ECEDEA;
-  --body-text: #242424;
-  --surface: #FFFFFF;
+    --body-text: #242424;
+    --brand-blue: #1C69C3;
+    --brand-orange: #E3963C;
+    --page-background: #ECEDEA;
+    --surface: #FFFFFF;
+    color-scheme: light;
 }
-html, body { min-height: 100%; background: var(--page-background); color: var(--body-text); }
+
+html,
 body {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  font-family: "Lora", Georgia, serif;
-  font-weight: 400;
-  line-height: 1.75;
+    background: var(--page-background);
+    color: var(--body-text);
+    min-height: 100%;
 }
-main { flex: 1 0 auto; }
-.navbar, .footer { flex-shrink: 0; }
-h1, h2, h3, h4, .title, .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; }
-.navbar { background: var(--brand-blue); }
-.navbar-menu { background: var(--brand-blue); }
-.navbar-item { color: #FFFFFF; }
-.navbar-item:hover, .navbar-item:focus, .navbar-item.is-active {
-  background: rgba(255,255,255,.12) !important; color: #FFFFFF !important;
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Lora", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.75;
+    min-height: 100vh;
 }
+
+main {
+    flex: 1 0 auto;
+}
+
+.navbar,
+.footer {
+    flex-shrink: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+.title,
+.brand-name {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+
+.navbar {
+    background: var(--brand-blue);
+}
+
+.navbar-menu {
+    background: var(--brand-blue);
+}
+
+.navbar-item {
+    color: #FFFFFF;
+}
+
+.navbar-item:hover,
+.navbar-item:focus,
+.navbar-item.is-active {
+    background: rgba(255, 255, 255, .12) !important;
+    color: #FFFFFF !important;
+}
+
 .navbar-brand .brand-name {
-  font-family: "Playfair Display", Georgia, serif;
-  font-weight: 700;
-  font-size: 1.45rem;
-  letter-spacing: -.02em;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -.02em;
 }
-.navbar-burger { color: #FFFFFF; }
-.navbar-burger:hover { background: rgba(255,255,255,.12); }
-.title { color: var(--body-text); }
-.subtitle { color: #555555; }
-a { color: var(--brand-blue); }
-a:hover { color: var(--brand-orange); }
-.text-link { color: var(--brand-blue); text-decoration: underline; text-underline-offset: .18em; }
-.button { border-radius: 4px; font-family: "Lora", Georgia, serif; }
-.button.is-primary { background: var(--brand-blue); border-color: var(--brand-blue); color: #FFFFFF; }
-.button.is-primary:hover { background: #15569f; border-color: #15569f; color: #FFFFFF; }
-.button.is-secondary { background: var(--brand-orange); border-color: var(--brand-orange); color: #FFFFFF; }
-.button.is-secondary:hover { background: #c77c2a; border-color: #c77c2a; color: #FFFFFF; }
-.hero-body { padding: 4rem 1.5rem 3rem; }
-.intro-copy { font-size: 1.2rem; max-width: 42rem; }
-.portrait-frame { max-width: 440px; margin-inline: auto; overflow: hidden; border-radius: 4px; }
-.author-portrait { display: block; width: 100%; height: auto; object-fit: cover; }
-.home-intro { max-width: 880px; margin-inline: auto; }
-.page-header { max-width: 900px; margin-inline: auto; }
-.womm-wordmark { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto 1.5rem; }
-.portfolio-section { max-width: 900px; margin-inline: auto; }
-.creative-writing { padding-top: 3rem; }
-.work-list { margin-top: 1.5rem; }
-.work-entry { padding: 0 0 1.35rem; margin: 0 0 1.5rem; border-bottom: 1px solid rgba(36,36,36,.16); }
-.work-entry:last-child { border-bottom: 0; }
-.work-entry .title { margin-bottom: .35rem; }
-.work-entry .subtitle { margin-bottom: .75rem; }
-.footer { margin-top: auto; background: var(--brand-blue); color: #FFFFFF; padding: 2rem 1.5rem; }
-.footer p, .footer a { color: #FFFFFF; }
-.footer a:hover { color: var(--brand-orange); }
+
+.navbar-burger {
+    color: #FFFFFF;
+}
+
+.navbar-burger:hover {
+    background: rgba(255, 255, 255, .12);
+}
+
+.title {
+    color: var(--body-text);
+}
+
+.subtitle {
+    color: #555555;
+}
+
+a {
+    color: var(--brand-blue);
+}
+
+a:hover {
+    color: var(--brand-orange);
+}
+
+.text-link {
+    color: var(--brand-blue);
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+
+.button {
+    border-radius: 4px;
+    font-family: "Lora", Georgia, serif;
+}
+
+.button.is-primary {
+    background: var(--brand-blue);
+    border-color: var(--brand-blue);
+    color: #FFFFFF;
+}
+
+.button.is-primary:hover {
+    background: #15569f;
+    border-color: #15569f;
+    color: #FFFFFF;
+}
+
+.button.is-secondary {
+    background: var(--brand-orange);
+    border-color: var(--brand-orange);
+    color: #FFFFFF;
+}
+
+.button.is-secondary:hover {
+    background: #c77c2a;
+    border-color: #c77c2a;
+    color: #FFFFFF;
+}
+
+.hero-body {
+    padding: 4rem 1.5rem 3rem;
+}
+
+.intro-copy {
+    font-size: 1.2rem;
+    max-width: 42rem;
+}
+
+.portrait-frame {
+    border-radius: 4px;
+    margin-inline: auto;
+    max-width: 440px;
+    overflow: hidden;
+}
+
+.author-portrait {
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.home-intro {
+    margin-inline: auto;
+    max-width: 880px;
+}
+
+.page-header {
+    margin-inline: auto;
+    max-width: 900px;
+}
+
+.womm-wordmark {
+    display: block;
+    height: auto;
+    margin: 0 auto 1.5rem;
+    max-width: 620px;
+    width: 100%;
+}
+
+.portfolio-section {
+    margin-inline: auto;
+    max-width: 900px;
+}
+
+.creative-writing {
+    padding-top: 3rem;
+}
+
+.work-list {
+    margin-top: 1.5rem;
+}
+
+.work-entry {
+    border-bottom: 1px solid rgba(36, 36, 36, .16);
+    margin: 0 0 1.5rem;
+    padding: 0 0 1.35rem;
+}
+
+.work-entry:last-child {
+    border-bottom: 0;
+}
+
+.work-entry .title {
+    margin-bottom: .35rem;
+}
+
+.work-entry .subtitle {
+    margin-bottom: .75rem;
+}
+
+.footer {
+    background: var(--brand-blue);
+    color: #FFFFFF;
+    margin-top: auto;
+    padding: 2rem 1.5rem;
+}
+
+.footer p,
+.footer a {
+    color: #FFFFFF;
+}
+
+.footer a:hover {
+    color: var(--brand-orange);
+}
+
 @media (max-width: 768px) {
-  .hero-body { padding: 2.5rem 1.25rem; }
-  .hero .title.is-1, .page-header .title.is-1 { font-size: 2.4rem; }
-  .navbar-menu { box-shadow: 0 8px 12px rgba(0,0,0,.12); }
+    .hero-body {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .hero .title.is-1,
+    .page-header .title.is-1 {
+        font-size: 2.4rem;
+    }
+
+    .navbar-menu {
+        box-shadow: 0 8px 12px rgba(0, 0, 0, .12);
+    }
 }
