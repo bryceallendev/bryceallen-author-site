@@ -79,8 +79,8 @@
         const burger = document.querySelector(".navbar-burger");
         const menu = document.getElementById("navbarMenu");
         if (!burger || !menu) {
-        return;
-    }
+            return;
+        }
         burger.addEventListener("click", function() {
             const isExpanded = burger.classList.toggle("is-active");
             menu.classList.toggle("is-active", isExpanded);
